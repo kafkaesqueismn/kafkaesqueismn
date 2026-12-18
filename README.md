@@ -12,10 +12,10 @@ $ cat roadmap.txt
 [1] build foundations  →  [2] PhD  →  [3] security / AI research
 
 $ ls ~/stack
-python  rust  scapy  pyside6  tauri  jupyter
+python  rust  numpy  scapy  pyside6  tauri  jupyter
 ```
 
-### featured
+### featured: my strongest work
 
 **[lethe](https://github.com/kafkaesqueismn/lethe)** · *Rust + Tauri* · *work in progress*\
 A private messenger designed to have **no user identifiers**: no accounts, phone numbers or usernames. Contacts connect through anonymous one-way queues on relays (SimpleX-style), with Double Ratchet end-to-end encryption, certificate-pinned TLS 1.3, fixed-size padded frames and optional Tor.
@@ -23,8 +23,8 @@ A private messenger designed to have **no user identifiers**: no accounts, phone
 - **where it is now:** an early prototype. Expect rough edges, missing features and breaking changes, and the cryptography has not been independently audited, so it is not ready for real use yet.
 - **where it is going:** a fully fledged messenger for desktop and mobile, built on that design.
 
-**[deobfuscator](https://github.com/kafkaesqueismn/deobfuscator)** · *Python, stdlib only*\
-A multi-decoder for CTFs and malware triage: Base64, Base32, hex, URL, ROT13 and single-byte XOR brute force. Its chain mode peels layered encodings automatically, e.g. `url → base64 → rot13 → base32 → flag{…}`.
+**[tensorless](https://github.com/kafkaesqueismn/tensorless)** · *Python + NumPy, no frameworks*\
+Deep learning from scratch: no PyTorch, no TensorFlow, no autograd. Every forward pass, backward pass and optimiser update is written by hand, and **every gradient is verified against finite differences**. Trains a CNN (im2col convolutions, max-pool, AdamW, cosine LR) to **99.24% on MNIST** on a laptop CPU.
 
 ### projects by area
 
@@ -32,7 +32,8 @@ A multi-decoder for CTFs and malware triage: Base64, Base32, hex, URL, ROT13 and
 | --- | --- | --- |
 | **crypto** | [pgp-messenger](https://github.com/kafkaesqueismn/pgp-messenger) | Desktop GUI for encrypting, decrypting, signing and verifying messages & files with OpenPGP (PGPy + PySide6) |
 | | [cipher-toolkit](https://github.com/kafkaesqueismn/cipher-toolkit) | Classical ciphers (Caesar, Vigenère, XOR) and the attacks that break them |
-| **malware / RE** | [static-analyser](https://github.com/kafkaesqueismn/static-analyser) | Inspects files without running them: hashes, file type, PE/ELF headers, entropy, strings, IOCs |
+| **malware / RE** | [deobfuscator](https://github.com/kafkaesqueismn/deobfuscator) | Multi-decoder for CTFs and malware triage; chain mode peels layered encodings automatically |
+| | [static-analyser](https://github.com/kafkaesqueismn/static-analyser) | Inspects files without running them: hashes, file type, PE/ELF headers, entropy, strings, IOCs |
 | **blue team** | [pcap-analyser](https://github.com/kafkaesqueismn/pcap-analyser) | Scapy CLI that hunts packet captures for port scans, DNS tunnelling, cleartext creds and unusual ports |
 | | [log-analyser](https://github.com/kafkaesqueismn/log-analyser) | Hunts SSH auth logs for brute-force attempts and suspicious logins |
 | | [password-checker](https://github.com/kafkaesqueismn/password-checker) | Scores password strength and checks breaches via HIBP's k-anonymity API |
