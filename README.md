@@ -1,64 +1,37 @@
-## hello, I am kafka.
+# kafka
 
-**Co-founder & CEO of Selvance**
+**Co-founder & CEO of Selvance** · [metamorphs.dev](https://metamorphs.dev)
 
-I study cybersecurity and computer science. I like taking systems apart to see how they break, and I want to research AI security.
+I study cybersecurity and computer science. I like building things from first principles, from the maths behind a neural network to the physics of a planetary orbit. My long-term goal is AI research.
 
 I believe in technological acceleration and transhumanism.
 
-**[metamorphs.dev](https://metamorphs.dev)**: portfolio, projects & write-ups
+## selected work
 
-```console
-$ whoami
-kafka: co-founder & CEO of Selvance, aspiring AI researcher
+### [AETHER](https://github.com/kafkaesqueismn/aether) · real-time GPU simulation
 
-$ cat roadmap.txt
-[1] build foundations  →  [2] PhD  →  [3] security / AI research
+I built a simulation that lets you move 250,000 particles with your hands. A webcam tracks your gestures. Make a fist to pull particles in, open your palm to push them away, or pinch a planet and throw it.
 
-$ ls ~/stack
-python  rust  numpy  scapy  pyside6  tauri  jupyter
-```
+[![A fist drawing a stream of particles out of a rotating disc in AETHER](https://raw.githubusercontent.com/kafkaesqueismn/aether/main/docs/orbital.jpg)](https://github.com/kafkaesqueismn/aether)
 
-### featured: my strongest work
+### [Kepler](https://github.com/kafkaesqueismn/kepler) · orbital mechanics in Rust
 
-**[lethe](https://github.com/kafkaesqueismn/lethe)** · *Rust + Tauri* · *work in progress*\
-A private messenger designed to have **no user identifiers**: no accounts, phone numbers or usernames. Contacts connect through anonymous one-way queues on relays (SimpleX-style), with Double Ratchet end-to-end encryption, certificate-pinned TLS 1.3, fixed-size padded frames and optional Tor.
+How far off would I be if I simulated the solar system for 30 years? I wrote a dependency-free simulator and compared its results with NASA JPL’s data. Adding relativistic corrections cut the error in Mercury’s final position from **5,319 km to 1.3 km**.
 
-- **where it is now:** an early prototype. Expect rough edges, missing features and breaking changes, and the cryptography has not been independently audited, so it is not ready for real use yet.
-- **where it is going:** a fully fledged messenger for desktop and mobile, built on that design.
+### [Chronos](https://github.com/kafkaesqueismn/chronos) · Rust debugger for Linux x86-64
 
-**[tensorless](https://github.com/kafkaesqueismn/tensorless)** · *Python + NumPy, no frameworks*\
-Deep learning from scratch: no PyTorch, no TensorFlow, no autograd. Every forward pass, backward pass and optimiser update is written by hand, and **every gradient is verified against finite differences**. Trains a CNN (im2col convolutions, max-pool, AdamW, cosine LR) to **99.24% on MNIST** on a laptop CPU.
+I wanted to see exactly when a program went wrong. Chronos lets you scrub through recorded instructions, inspect registers and stack bytes at each step, and restore earlier checkpoints in single-threaded programs.
 
-### projects by area
+### [Tensorless](https://github.com/kafkaesqueismn/tensorless) · deep learning in NumPy
 
-| area | repo | what it does |
-| --- | --- | --- |
-| **crypto** | [pgp-messenger](https://github.com/kafkaesqueismn/pgp-messenger) | Desktop GUI for encrypting, decrypting, signing and verifying messages & files with OpenPGP (PGPy + PySide6) |
-| | [cipher-toolkit](https://github.com/kafkaesqueismn/cipher-toolkit) | Classical ciphers (Caesar, Vigenère, XOR) and the attacks that break them |
-| **malware / RE** | [deobfuscator](https://github.com/kafkaesqueismn/deobfuscator) | Multi-decoder for CTFs and malware triage; chain mode peels layered encodings automatically |
-| | [static-analyser](https://github.com/kafkaesqueismn/static-analyser) | Inspects files without running them: hashes, file type, PE/ELF headers, entropy, strings, IOCs |
-| **blue team** | [pcap-analyser](https://github.com/kafkaesqueismn/pcap-analyser) | Scapy CLI that hunts packet captures for port scans, DNS tunnelling, cleartext creds and unusual ports |
-| | [log-analyser](https://github.com/kafkaesqueismn/log-analyser) | Hunts SSH auth logs for brute-force attempts and suspicious logins |
-| | [password-checker](https://github.com/kafkaesqueismn/password-checker) | Scores password strength and checks breaches via HIBP's k-anonymity API |
-| **ML × security** | [network-scan-detector](https://github.com/kafkaesqueismn/network-scan-detector) | Notebook training a decision tree to detect port scans: a first step into ML for security |
+I wrote the forward passes, backpropagation and optimiser updates by hand, then checked every gradient against finite differences. My convolutional network reached **99.24% accuracy on MNIST** on a laptop CPU.
 
-Also into **offense** (red teaming, penetration testing) and, increasingly, **AI security**.
+## security projects
 
-### currently learning
-
-- Linux internals & privilege escalation
-- Networking fundamentals and Active Directory attacks
-- x86/x64 assembly for reverse engineering
-- CTFs and HackTheBox / TryHackMe labs
-
-### goals
-
-- [ ] OSCP
-- [ ] Land a security / research internship
-- [ ] Publish a write-up or small piece of research
-- [ ] PhD in security / AI security
+- [Lethe](https://github.com/kafkaesqueismn/lethe) — an experimental private messenger built around anonymous queues, with no accounts or usernames. Still in development and unaudited.
+- [Security Workbench](https://github.com/kafkaesqueismn/workbench) — a terminal interface that lets you pipe results between four analysis tools.
+- [Vigil](https://github.com/kafkaesqueismn/vigil) — four security tools in a single Python CLI with no external dependencies.
 
 ---
 
-<sub>*"A cage went in search of a bird."* — still searching for bugs.</sub>
+<sub>*“A cage went in search of a bird.”* — still searching for bugs.</sub>
