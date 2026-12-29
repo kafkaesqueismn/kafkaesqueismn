@@ -1,12 +1,16 @@
 ## hello, I am kafka.
 
-First-year Cybersecurity & CS student and aspiring security / AI researcher who likes taking things apart to see how they break.
+**Co-founder & CEO of Selvance**
+
+I study cybersecurity and computer science. I like taking systems apart to see how they break, and I want to research AI security.
+
+I believe in technological acceleration and transhumanism.
 
 **[metamorphs.dev](https://metamorphs.dev)**: portfolio, projects & write-ups
 
 ```console
 $ whoami
-kafka: student, aspiring cybersecurity / AI researcher
+kafka: co-founder & CEO of Selvance, aspiring AI researcher
 
 $ cat roadmap.txt
 [1] build foundations  →  [2] PhD  →  [3] security / AI research
